@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disney Movies 💫</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>Disney Movies</h1>
+
+    <div class="header-botoes">
+        <button onclick="abrirModal()">+ Novo Filme</button>
+
+        <input type="text" id="filtroGenero" placeholder="Filtrar por gênero">
+        <button onclick="filtrarGenero()">Filtrar</button>
+        <button onclick="limparFiltro()">Limpar</button>
+    </div>
+</header>
+
+
+
+    <main>
+        <table>
+            <thead>
+                <tr>
+                    <th>Capa</th>
+                    <th>Nome</th>
+                    <th>Gênero</th>
+                    <th>Ano</th>
+                    <th>Classificação</th>
+                    <th>Produtora</th>
+                </tr>
+            </thead>
+            <tbody id="dados"></tbody>
+        </table>
+    </main>
+    <!--Criar Modal-->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h2>Novo Filme</h2>
+            <input type="file" id="capa" accept="image/*">
+            <input type="text" id="nome" placeholder="Nome">
+            <input type="text" id="genero" placeholder="Gênero">
+            <input type="date" id="ano"> 
+            <input type="text" id="classificacao" placeholder="Classificação">
+            <input type="text" id="produtora" placeholder="Produtora">
+ 
+
+            <div class="modal-buttons">
+                <button onclick="salvarFilme()">Salvar</button>
+                <button onclick="fecharModal()">Cancelar</button> 
+             
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>

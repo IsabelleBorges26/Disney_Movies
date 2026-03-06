@@ -1,0 +1,99 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+header{
+    background: #7c8ff9;
+    color: #01116c;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+button{
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    background: #01116c;
+    color: white;
+    border-radius: 4px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+main {
+    padding: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #01116c;
+    color: white;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    background: rgba(0, 0, 0, 0.5);
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%; 
+}
+
+.modal-content {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    margin: 100px auto;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.filtro{
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-botoes{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-botoes input{
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
